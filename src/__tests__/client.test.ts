@@ -108,11 +108,13 @@ describe("sales.receipts", () => {
 
   it("create — POST /v1/sales/sales-receipts", async () => {
     spy.mockResolvedValueOnce(mockOk({ id: "new-id" }));
-    await client.sales.receipts.create({
+    const receipt = {
       customerId: 1,
       receiptBookId: 2,
       saleConditionId: 3,
-    });
+      returnsStock: false,
+    };
+    await client.sales.receipts.create(receipt);
     const req = lastRequest(spy);
     expect(req.url).toContain("/v1/sales/sales-receipts");
     expect(req.method).toBe("POST");
