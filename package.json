@@ -33,7 +33,7 @@
     "openapi-typescript": "^7.4.4",
     "semantic-release": "^25.0.5",
     "typescript": "^5.5.4",
-    "vitest": "^4.1.5"
+    "vitest": "^4.1.12"
   },
   "publishConfig": {
     "access": "public",
@@ -44,5 +44,19 @@
     "type": "git",
     "url": "git+https://github.com/peakly/peakly-sdk.git"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "pnpm": {
+    "overrides": {
+      "brace-expansion@2": "2.1.7",
+      "js-yaml@4": "4.3.2",
+      "nanoid@3": "3.3.18",
+      "postcss@8": "8.5.23",
+      "source-map-js@1": "1.2.2",
+      "vite@8": "8.1.6",
+      "handlebars@4": "4.7.10",
+      "cross-spawn@7": "7.1.2",
+      "undici@6": "6.29.1",
+      "undici@7": "7.30.1"
+    }
+  }
 }
